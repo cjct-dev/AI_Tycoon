@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "day": 230,
+  "cash": 34989,
+  "rep": 92,
+  "office": 2,
+  "team": [
+    {
+      "name": 0,
+      "role": 0,
+      "level": 2,
+      "course": 0
+    },
+    {
+      "name": 1,
+      "role": 1,
+      "level": 2,
+      "course": 0
+    },
+    {
+      "name": 2,
+      "role": 2,
+      "level": 1,
+      "course": 0
+    },
+    {
+      "name": 3,
+      "role": 3,
+      "level": 2,
+      "course": 0
+    },
+    {
+      "name": 4,
+      "role": 4,
+      "level": 1,
+      "course": 0
+    },
+    {
+      "name": 5,
+      "role": 1,
+      "level": 1,
+      "course": 0
+    }
+  ],
+  "rigs": [
+    3,
+    3
+  ],
+  "tech": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+  ],
+  "science": 13,
+  "run": null,
+  "apis": [
+    {
+      "kind": 3,
+      "score": 78,
+      "student": false,
+      "compact": false,
+      "price": 1,
+      "age": 172
+    },
+    {
+      "kind": 7,
+      "score": 91,
+      "student": false,
+      "compact": false,
+      "price": 1,
+      "age": 0
+    }
+  ],
+  "shipped": [
+    1,
+    1,
+    1,
+    3,
+    1,
+    2,
+    2,
+    1
+  ],
+  "best": [
+    80,
+    80,
+    82,
+    82,
+    83,
+    86,
+    86,
+    91
+  ],
+  "event": null,
+  "next_event": 230,
+  "throttle": 0,
+  "tired": 0,
+  "seed": 1916164511,
+  "debt": 0,
+  "log": [
+    "Day 230   Hosted Frontier model. +$22497 and +3 research.",
+    "Day 230   Frontier model entered Release.",
+    "Day 226   Extra review funded. +6 quality.",
+    "Day 226   Frontier model entered Evaluate.",
+    "Day 219   Frontier model entered Align.",
+    "Day 216   Keeping the full model.",
+    "Day 216   Frontier model entered Fine-tune.",
+    "Day 213   Decline invitation",
+    "Day 208   Frontier model entered Pretrain.",
+    "Day 203   Started Frontier model for Meridian.",
+    "Day 203   Licensed Scene narrator. +$41492 and +1 research.",
+    "Day 203   Scene narrator entered Release.",
+    "Day 201   Throttle for 6 days",
+    "Day 200   Extra review funded. +6 quality.",
+    "Day 200   Scene narrator entered Evaluate.",
+    "Day 195   Scene narrator entered Align.",
+    "Day 193   Keeping the full model.",
+    "Day 193   Scene narrator entered Fine-tune.",
+    "Day 187   Push through",
+    "Day 187   Scene narrator entered Pretrain.",
+    "Day 187   Luca reached level 2.",
+    "Day 187   Mei reached level 2.",
+    "Day 182   Started Scene narrator for Fieldglass.",
+    "Day 182   Training started. Specialist off duty for 5 days.",
+    "Day 182   Training started. Specialist off duty for 5 days.",
+    "Day 182   Installed Compute pod.",
+    "Day 182   Ivy joined as Data scientist.",
+    "Day 182   Licensed Scene narrator. +$45551 and +3 research.",
+    "Day 182   Scene narrator entered Release.",
+    "Day 177   Extra review funded. +6 quality.",
+    "Day 177   Scene narrator entered Evaluate.",
+    "Day 169   Scene narrator entered Align.",
+    "Day 168   Throttle for 6 days",
+    "Day 166   Keeping the full model.",
+    "Day 166   Scene narrator entered Fine-tune.",
+    "Day 159   Scene narrator entered Pretrain.",
+    "Day 153   Started Scene narrator for Fieldglass.",
+    "Day 153   Installed Compute pod.",
+    "Day 153   Sam joined as Systems engineer.",
+    "Day 153   Moved into the Frontier campus.",
+    "Day 153   Researched Fast interconnects.",
+    "Day 153   Researched Expert routing.",
+    "Day 153   Licensed Code assistant. +$24838 and +1 research.",
+    "Day 153   Code assistant entered Release.",
+    "Day 151   Decline invitation",
+    "Day 149   Extra review funded. +6 quality.",
+    "Day 149   Code assistant entered Evaluate.",
+    "Day 143   Code assistant entered Align.",
+    "Day 140   Keeping the full model.",
+    "Day 140   Code assistant entered Fine-tune."
+  ],
+  "history": [
+    9433,
+    9122,
+    8808,
+    8494,
+    8176,
+    7858,
+    7550,
+    3442,
+    3130,
+    2818,
+    2502,
+    2186,
+    22871,
+    22475,
+    22088,
+    21701,
+    21310,
+    20903,
+    20492,
+    20081,
+    19666,
+    19251,
+    18844,
+    18437,
+    18025,
+    17613,
+    17197,
+    16781,
+    16361,
+    15941,
+    11727,
+    11313,
+    10895,
+    31676,
+    31260,
+    30844,
+    30423,
+    30002,
+    29535,
+    29068,
+    28598,
+    28128,
+    27654,
+    27180,
+    26702,
+    26224,
+    25752,
+    25280,
+    24804,
+    24328,
+    23848,
+    23368,
+    22884,
+    22400,
+    21920,
+    21440,
+    13955,
+    13470,
+    12981,
+    12492
+  ],
+  "won": true,
+  "priority": false,
+  "records": [
+    [
+      7,
+      91,
+      true,
+      22497
+    ],
+    [
+      6,
+      85,
+      false,
+      41492
+    ],
+    [
+      6,
+      86,
+      false,
+      45551
+    ],
+    [
+      5,
+      86,
+      false,
+      24838
+    ],
+    [
+      5,
+      82,
+      false,
+      25960
+    ],
+    [
+      4,
+      83,
+      false,
+      16655
+    ],
+    [
+      3,
+      82,
+      false,
+      7639
+    ],
+    [
+      3,
+      78,
+      true,
+      2011
+    ],
+    [
+      3,
+      82,
+      false,
+      9094
+    ],
+    [
+      2,
+      82,
+      false,
+      5713
+    ],
+    [
+      1,
+      80,
+      false,
+      2918
+    ],
+    [
+      0,
+      80,
+      false,
+      1996
+    ]
+  ],
+  "cycle": 0,
+  "deadline": 290,
+  "reliable_days": 0,
+  "wins": 0
+}

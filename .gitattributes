@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+# Baked sprites, masks, icons and documentation screenshots
+*.qoi binary
+*.bin binary
+*.ico binary
+*.icns binary
+*.png binary

@@ -1,0 +1,17 @@
+/target/
+/dist/
+*.ppm
+*.tmp
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local saves when FRONTIER_LAB_HOME points into a checkout
+.frontier-lab.lock
+lab.json
+lab-[23].json
+lab.*.bak
+lab-[23].*.bak
+preferences.json
+preferences.*.bak
+recovery-*.json

@@ -1,0 +1,69 @@
+name: Desktop builds
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, windows-2022, macos-15]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: libsdl-org/SDL
+          ref: release-2.32.10
+          path: target/sdl-source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test source archive and Steam preview
+        run: |
+          python tools/test_source.py
+          python tools/test_preview.py
+      - name: Linux display and audio headers
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libsdl2-dev
+      - name: Set up Rust
+        run: rustup update stable && rustup default stable
+      - name: Check formatting and lint Rust
+        if: runner.os == 'Linux'
+        run: |
+          rustup component add rustfmt clippy
+          cargo fmt --all -- --check
+          cargo clippy --locked --all-targets -- -D warnings
+      - name: macOS architectures
+        if: runner.os == 'macOS'
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - name: Build SDL and test the game
+        run: python tools/package.py --build
+      - name: Test packaged saves on Linux
+        if: runner.os == 'Linux'
+        run: |
+          tar -xzf dist/frontier-lab-linux.tar.gz -C dist
+          python tools/test_linux.py dist/linux/frontier-lab
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frontier-lab-${{ runner.os }}
+          path: |
+            dist/*.tar.gz
+            dist/*.zip
+          if-no-files-found: error
+      - name: Pack Rust source, documentation and original assets
+        if: runner.os == 'Linux'
+        run: python tools/source.py
+      - uses: actions/upload-artifact@v4
+        if: runner.os == 'Linux'
+        with:
+          name: frontier-lab-source
+          path: dist/frontier-lab-source.zip
+          if-no-files-found: error

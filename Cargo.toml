@@ -1,0 +1,16 @@
+[package]
+name = "frontier-lab"
+version = "0.4.0"
+edition = "2024"
+description = "An offline AI lab management game"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+strip = true
+lto = "thin"
